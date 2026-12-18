@@ -11,8 +11,10 @@ are reused. Local development does not register a worker; test a production buil
   graph, manifest, icons, and a small offline fallback. It does not follow Vite's
   `dynamicImports`, download other projects, or precache the photo library.
 - React project routes (recipes, recipe details, meal prep, Hearthstone) use
-  `React.lazy` and `Suspense`. Little Wonders, restaurants, Maple, and mortgage
-  already have separate HTML entries and download when opened.
+  `React.lazy` and `Suspense`. Little Wonders, restaurants, Maple, mortgage
+  and [Tide & Timber](../gallery/README.md) have separate entries. The gallery
+  loads its 3D viewer and selected GLB on demand. Requested GLBs share the
+  same runtime cache limits as the other project assets.
   Project preview images and the below-the-fold About photo use native lazy
   loading. Browser viewport heuristics determine exactly when images download.
 - Visited projects save their own HTML and eager dependency graph, including a

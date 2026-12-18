@@ -83,6 +83,13 @@ export const data = {
   ],
   projects: [
     {
+      image: '/images/tide-and-timber.webp',
+      localHref: '/gallery/',
+      heading: 'Tide & Timber',
+      description: 'A 3D model gallery from Oʻahu to the Pacific Northwest. Poke a jelly shark or turn a woodland animal to find the landscape painted into its coat.',
+      tags: ['three.js', 'react', '3D modeling'],
+    },
+    {
       image: '/images/maple/victoria-sky.webp',
       localHref: '/maple/',
       heading: 'Maple Fieldguide',
