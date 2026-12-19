@@ -15,6 +15,7 @@ const pages = Object.fromEntries(
   [
     ["/", "index.html"],
     ["/eat/", "eat/index.html"],
+    ["/gallery/", "gallery/index.html"],
     ["/learn/", "learn/index.html"],
     ["/maple/", "maple/index.html"],
     ["/mortgage/", "mortgage/index.html"],
@@ -46,7 +47,7 @@ async function walk(dir = "") {
     if (entry.isDirectory()) {
       if (path !== ".vite") await walk(`${path}/`);
     } else if (
-      /\.(?:js|css|png|jpe?g|webp|svg|ico|woff2?|json|webmanifest|mp3|html)$/.test(
+      /\.(?:js|css|png|jpe?g|webp|glb|svg|ico|woff2?|json|webmanifest|mp3|html)$/.test(
         path,
       )
     ) {
