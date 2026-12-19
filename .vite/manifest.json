@@ -1,4 +1,24 @@
 {
+  "../../node_modules/.pnpm/@fontsource-variable+dm-sans@5.3.1/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-normal.woff2": {
+    "file": "assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2",
+    "src": "../../node_modules/.pnpm/@fontsource-variable+dm-sans@5.3.1/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-normal.woff2"
+  },
+  "../../node_modules/.pnpm/@fontsource-variable+dm-sans@5.3.1/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2": {
+    "file": "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+    "src": "../../node_modules/.pnpm/@fontsource-variable+dm-sans@5.3.1/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2"
+  },
+  "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-normal.woff2": {
+    "file": "assets/fraunces-latin-ext-wght-normal-BEz0SrGU.woff2",
+    "src": "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-normal.woff2"
+  },
+  "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2": {
+    "file": "assets/fraunces-latin-wght-normal-rT_7SC_4.woff2",
+    "src": "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2"
+  },
+  "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-normal.woff2": {
+    "file": "assets/fraunces-vietnamese-wght-normal-C9DpIQ5T.woff2",
+    "src": "../../node_modules/.pnpm/@fontsource-variable+fraunces@5.3.2/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-normal.woff2"
+  },
   "_Header-CoKQlZXS.js": {
     "file": "assets/Header-CoKQlZXS.js",
     "name": "Header",
@@ -13,29 +33,43 @@
       "_client-Dlbw7WXd.js"
     ]
   },
-  "_check-D5QwCNKL.js": {
-    "file": "assets/check-D5QwCNKL.js",
-    "name": "check",
+  "_arrow-left-DHpwXYHA.js": {
+    "file": "assets/arrow-left-DHpwXYHA.js",
+    "name": "arrow-left",
     "imports": [
-      "_chevron-down-DCn7hpzv.js"
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
-  "_chevron-down-DCn7hpzv.js": {
-    "file": "assets/chevron-down-DCn7hpzv.js",
-    "name": "chevron-down",
+  "_arrow-right-BSrPZAJT.js": {
+    "file": "assets/arrow-right-BSrPZAJT.js",
+    "name": "arrow-right",
     "imports": [
       "_client-Dlbw7WXd.js"
+    ]
+  },
+  "_check-DtJBMCq9.js": {
+    "file": "assets/check-DtJBMCq9.js",
+    "name": "check",
+    "imports": [
+      "_arrow-right-BSrPZAJT.js"
+    ]
+  },
+  "_chevron-down-B0tHFue1.js": {
+    "file": "assets/chevron-down-B0tHFue1.js",
+    "name": "chevron-down",
+    "imports": [
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
   "_client-Dlbw7WXd.js": {
     "file": "assets/client-Dlbw7WXd.js",
     "name": "client"
   },
-  "_external-link-BnZlpOwq.js": {
-    "file": "assets/external-link-BnZlpOwq.js",
+  "_external-link-wJZxDvil.js": {
+    "file": "assets/external-link-wJZxDvil.js",
     "name": "external-link",
     "imports": [
-      "_chevron-down-DCn7hpzv.js"
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
   "_index-DR_ms2Q-.js": {
@@ -53,18 +87,25 @@
     "file": "assets/recipes-DlhLQujm.js",
     "name": "recipes"
   },
-  "_search-C5Kc9JZX.js": {
-    "file": "assets/search-C5Kc9JZX.js",
-    "name": "search",
+  "_rotate-ccw-BfOJJ913.js": {
+    "file": "assets/rotate-ccw-BfOJJ913.js",
+    "name": "rotate-ccw",
     "imports": [
-      "_chevron-down-DCn7hpzv.js"
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
-  "_x-cBMOwkPa.js": {
-    "file": "assets/x-cBMOwkPa.js",
+  "_search-D6HFIudC.js": {
+    "file": "assets/search-D6HFIudC.js",
+    "name": "search",
+    "imports": [
+      "_arrow-right-BSrPZAJT.js"
+    ]
+  },
+  "_x-D1J-rRSm.js": {
+    "file": "assets/x-D1J-rRSm.js",
     "name": "x",
     "imports": [
-      "_chevron-down-DCn7hpzv.js"
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
   "eat/index.html": {
@@ -83,17 +124,45 @@
       "assets/eat-e5sXNrR4.css"
     ]
   },
+  "gallery/index.html": {
+    "file": "assets/gallery-DrFnGfzI.js",
+    "name": "gallery",
+    "src": "gallery/index.html",
+    "isEntry": true,
+    "imports": [
+      "_client-Dlbw7WXd.js",
+      "_preload-helper-Dp1pzeXC.js",
+      "_arrow-left-DHpwXYHA.js",
+      "_arrow-right-BSrPZAJT.js",
+      "_check-DtJBMCq9.js",
+      "_rotate-ccw-BfOJJ913.js"
+    ],
+    "dynamicImports": [
+      "src/gallery/viewer.ts"
+    ],
+    "css": [
+      "assets/gallery-BiLm8Q7V.css"
+    ],
+    "assets": [
+      "assets/fraunces-vietnamese-wght-normal-C9DpIQ5T.woff2",
+      "assets/fraunces-latin-ext-wght-normal-BEz0SrGU.woff2",
+      "assets/fraunces-latin-wght-normal-rT_7SC_4.woff2",
+      "assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2",
+      "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+    ]
+  },
   "index.html": {
-    "file": "assets/portfolio-DPgqdpH6.js",
+    "file": "assets/portfolio-JLVAm-yQ.js",
     "name": "portfolio",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_client-Dlbw7WXd.js",
       "_preload-helper-Dp1pzeXC.js",
-      "_chevron-down-DCn7hpzv.js",
+      "_arrow-right-BSrPZAJT.js",
       "_index-DR_ms2Q-.js",
-      "_external-link-BnZlpOwq.js"
+      "_chevron-down-B0tHFue1.js",
+      "_external-link-wJZxDvil.js"
     ],
     "dynamicImports": [
       "src/pages/HearthstoneRandomCard.jsx",
@@ -102,7 +171,7 @@
       "src/pages/Recipe/MealPrepPage.tsx"
     ],
     "css": [
-      "assets/portfolio-0tbecdPO.css"
+      "assets/portfolio-BOutE-9R.css"
     ],
     "assets": [
       "assets/qbHome-C6zrn5pd.png"
@@ -122,31 +191,36 @@
     ]
   },
   "maple/index.html": {
-    "file": "assets/maple-C0vfJ-2G.js",
+    "file": "assets/maple-HRqqVgHS.js",
     "name": "maple",
     "src": "maple/index.html",
     "isEntry": true,
     "imports": [
       "_client-Dlbw7WXd.js",
-      "_chevron-down-DCn7hpzv.js",
-      "_search-C5Kc9JZX.js",
-      "_x-cBMOwkPa.js",
-      "_external-link-BnZlpOwq.js"
+      "_arrow-right-BSrPZAJT.js",
+      "_search-D6HFIudC.js",
+      "_x-D1J-rRSm.js",
+      "_chevron-down-B0tHFue1.js",
+      "_external-link-wJZxDvil.js",
+      "_arrow-left-DHpwXYHA.js"
     ],
     "css": [
       "assets/maple-C7rbJm4l.css"
     ]
   },
   "mortgage/index.html": {
-    "file": "assets/mortgage-DtFaib-S.js",
+    "file": "assets/mortgage-haRKhXAO.js",
     "name": "mortgage",
     "src": "mortgage/index.html",
     "isEntry": true,
     "imports": [
       "_client-Dlbw7WXd.js",
-      "_chevron-down-DCn7hpzv.js",
-      "_x-cBMOwkPa.js",
-      "_check-D5QwCNKL.js"
+      "_arrow-right-BSrPZAJT.js",
+      "_arrow-left-DHpwXYHA.js",
+      "_x-D1J-rRSm.js",
+      "_chevron-down-B0tHFue1.js",
+      "_rotate-ccw-BfOJJ913.js",
+      "_check-DtJBMCq9.js"
     ],
     "css": [
       "assets/mortgage-DySnWsfL.css"
@@ -162,6 +236,21 @@
     ],
     "css": [
       "assets/RestaurantMap-CIGW-MKW.css"
+    ]
+  },
+  "src/gallery/viewer.ts": {
+    "file": "assets/viewer-ypunnyNR.js",
+    "name": "viewer",
+    "src": "src/gallery/viewer.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "gallery/index.html",
+      "_client-Dlbw7WXd.js",
+      "_preload-helper-Dp1pzeXC.js",
+      "_arrow-left-DHpwXYHA.js",
+      "_arrow-right-BSrPZAJT.js",
+      "_check-DtJBMCq9.js",
+      "_rotate-ccw-BfOJJ913.js"
     ]
   },
   "src/images/bond.jpg": {
@@ -197,7 +286,7 @@
     "src": "src/images/sophie.jpg"
   },
   "src/pages/HearthstoneRandomCard.jsx": {
-    "file": "assets/HearthstoneRandomCard-BwDmNW84.js",
+    "file": "assets/HearthstoneRandomCard-bnV0VLzI.js",
     "name": "HearthstoneRandomCard",
     "src": "src/pages/HearthstoneRandomCard.jsx",
     "isDynamicEntry": true,
@@ -206,29 +295,30 @@
       "_Header-CoKQlZXS.js",
       "index.html",
       "_preload-helper-Dp1pzeXC.js",
-      "_chevron-down-DCn7hpzv.js",
+      "_arrow-right-BSrPZAJT.js",
       "_index-DR_ms2Q-.js",
-      "_external-link-BnZlpOwq.js"
+      "_chevron-down-B0tHFue1.js",
+      "_external-link-wJZxDvil.js"
     ],
     "css": [
       "assets/HearthstoneRandomCard-DH9-hN4V.css"
     ]
   },
   "src/pages/Recipe/MealPrepPage.tsx": {
-    "file": "assets/MealPrepPage-BfADMV4m.js",
+    "file": "assets/MealPrepPage-DkhH60RQ.js",
     "name": "MealPrepPage",
     "src": "src/pages/Recipe/MealPrepPage.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_client-Dlbw7WXd.js",
       "_recipes-DlhLQujm.js",
-      "_search-C5Kc9JZX.js",
-      "_check-D5QwCNKL.js",
-      "_chevron-down-DCn7hpzv.js"
+      "_search-D6HFIudC.js",
+      "_check-DtJBMCq9.js",
+      "_arrow-right-BSrPZAJT.js"
     ]
   },
   "src/pages/Recipe/RecipeDetailPage.tsx": {
-    "file": "assets/RecipeDetailPage-m42z33SD.js",
+    "file": "assets/RecipeDetailPage-qrCdGHa4.js",
     "name": "RecipeDetailPage",
     "src": "src/pages/Recipe/RecipeDetailPage.tsx",
     "isDynamicEntry": true,
@@ -239,12 +329,13 @@
       "index.html",
       "_index-DR_ms2Q-.js",
       "_preload-helper-Dp1pzeXC.js",
-      "_chevron-down-DCn7hpzv.js",
-      "_external-link-BnZlpOwq.js"
+      "_arrow-right-BSrPZAJT.js",
+      "_chevron-down-B0tHFue1.js",
+      "_external-link-wJZxDvil.js"
     ]
   },
   "src/pages/Recipe/RecipeListPage.tsx": {
-    "file": "assets/RecipeListPage-Kbyw7tyO.js",
+    "file": "assets/RecipeListPage--cK3Ms1e.js",
     "name": "RecipeListPage",
     "src": "src/pages/Recipe/RecipeListPage.tsx",
     "isDynamicEntry": true,
@@ -256,8 +347,9 @@
       "_Header-CoKQlZXS.js",
       "index.html",
       "_preload-helper-Dp1pzeXC.js",
-      "_chevron-down-DCn7hpzv.js",
-      "_external-link-BnZlpOwq.js"
+      "_arrow-right-BSrPZAJT.js",
+      "_chevron-down-B0tHFue1.js",
+      "_external-link-wJZxDvil.js"
     ]
   }
 }

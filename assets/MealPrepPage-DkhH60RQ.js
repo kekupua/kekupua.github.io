@@ -1,4 +1,4 @@
-import{r as c,j as e}from"./client-Dlbw7WXd.js";import{r as g}from"./recipes-DlhLQujm.js";import{S as T}from"./search-C5Kc9JZX.js";import{C as _}from"./check-D5QwCNKL.js";import{c as j}from"./chevron-down-DCn7hpzv.js";/**
+import{r as c,j as e}from"./client-Dlbw7WXd.js";import{r as g}from"./recipes-DlhLQujm.js";import{S as T}from"./search-D6HFIudC.js";import{C as _}from"./check-DtJBMCq9.js";import{c as j}from"./arrow-right-BSrPZAJT.js";/**
  * @license lucide-react v0.554.0 - ISC
  *
  * This source code is licensed under the ISC license.
